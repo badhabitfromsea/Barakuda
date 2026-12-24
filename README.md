@@ -1,6 +1,7 @@
 # BARAKUDA — Simulator Fisika 3D Desktop (Rust)
 
 **BARAKUDA** adalah aplikasi desktop simulasi fisika 3D interaktif yang dibangun menggunakan **Rust**, dengan tampilan bergaya **Neo-Brutalism** (warna cerah kontras tinggi, tipografi tegas, garis tepi hitam pekat, dan hard drop shadow tanpa blur).
+dibuat 100% pakai gemini helium 3
 
 ---
 
